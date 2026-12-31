@@ -34,10 +34,17 @@ if Q3 == "jupiter":
 else:
     print("Incorrect!")
 
-print(f"\nThank you for playing, {name}!")
-print(f"Your final score is: {score}/3")
+Q4 = input("What is the closest planet to our planet: ").strip().lower()
+if Q4 == "mars":
+    print("Correct!")
+    score += 1
+else:
+    print("Incorrect!")
 
-if score == 3:
+print(f"\nThank you for playing, {name}!")
+print(f"Your final score is: {score}/4")
+
+if score == 4:
     print("Amazing! You got a perfect score!")
 elif score >= 1:
     print("Good job! You got some answers right.")
